@@ -1,2 +1,14 @@
 # ai-portfolio
-Portfolio showcasing Artificial Intelligence, Machine learning, computer Vision, and Data Analysis projects.
+Welcome to my AI portfolio!
+## About me
+I am Artificial Intelligence student passionate about Machine Learning, Computer Vision, and Data Analysis.
+## Skills
+Python
+Git
+GitHub
+SQL (Learning)
+Machine Learning
+## Projects
+Coming soon..
+
+
